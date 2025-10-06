@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея - CoffeeMood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>CoffeeMood</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Головна</a></li>
+                    <li><a href="menu.html" class="nav-link">Меню</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Галерея</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакти</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Наша атмосфера</h2>
+            <p class="gallery-subtitle">Погляньте на затишні куточки нашої кав'ярні та смачні напої</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=300&fit=crop" alt="Інтер'єр кав'ярні">
+                    <div class="gallery-overlay">
+                        <h3>Затишний інтер'єр</h3>
+                        <p>Ідеальне місце для роботи та відпочинку</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" alt="Капучино">
+                    <div class="gallery-overlay">
+                        <h3>Артистичний капучино</h3>
+                        <p>Кожна чашка - це маленький твір мистецтва</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=300&fit=crop" alt="Кавові зерна">
+                    <div class="gallery-overlay">
+                        <h3>Якісні зерна</h3>
+                        <p>Тільки найкращі сорти кави з усього світу</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=300&fit=crop" alt="Робоче місце">
+                    <div class="gallery-overlay">
+                        <h3>Робочий простір</h3>
+                        <p>Зручні столи та Wi-Fi для продуктивної роботи</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Латте арт">
+                    <div class="gallery-overlay">
+                        <h3>Латте арт</h3>
+                        <p>Красиві малюнки на поверхні вашого напою</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=400&h=300&fit=crop" alt="Десерти">
+                    <div class="gallery-overlay">
+                        <h3>Смачні десерти</h3>
+                        <p>Свежі та апетитні солодощі до вашої кави</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=400&h=300&fit=crop" alt="Сніданок">
+                    <div class="gallery-overlay">
+                        <h3>Сніданки</h3>
+                        <p>Поживні та смачні сніданки для ідеального початку дня</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=300&fit=crop" alt="Вечірня атмосфера">
+                    <div class="gallery-overlay">
+                        <h3>Вечірня атмосфера</h3>
+                        <p>Затишне освітлення для романтичних зустрічей</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for enlarged images -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CoffeeMood</h3>
+                    <p>Ваш надійний партнер для ідеального початку дня</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакти</h4>
+                    <p>📍 вул. Кавова, 15, Київ</p>
+                    <p>📞 +38 (044) 123-45-67</p>
+                    <p>✉️ info@coffeemood.ua</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Години роботи</h4>
+                    <p>Пн-Пт: 7:00 - 22:00</p>
+                    <p>Сб-Нд: 8:00 - 23:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CoffeeMood. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
